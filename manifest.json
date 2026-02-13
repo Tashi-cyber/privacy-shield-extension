@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "URL Logger Extension",
+  "version": "1.0",
+  "description": "Logs current tab URL",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs"],
+  "host_permissions": ["<all_urls>"]
+}
